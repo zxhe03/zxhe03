@@ -46,12 +46,8 @@ My research interests focus on developing intelligent systems that can understan
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter"/>
 </p>
 
-Overleaf · Basic Linux
 
 **Currently Learning**
 
 <img src="https://skillicons.dev/icons?i=unity" />
 
-**AI Technologies**
-
-LLMs · VLMs · RAG · LoRA · Fine-tuning · Multimodal Learning · Conversational Memory
