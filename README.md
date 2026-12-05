@@ -26,28 +26,13 @@ My research interests focus on developing intelligent systems that can understan
 
 ### Languages and Tools
 
-**Programming & Machine Learning**
-
 <p align="left">
 <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn" />
 <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="48" height="48" alt="Hugging Face"/>
+<img src="https://skillicons.dev/icons?i=latex,unity" />
 </p>
 
-**Additional Languages (Basic)**
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,c,matlab,r" />
-</p>
-
-**Development & Research Tools**
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,anaconda,linux,ros,latex" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter"/>
-</p>
+<sub>Currently learning: Unity</sub>
 
 
-**Currently Learning**
-
-<img src="https://skillicons.dev/icons?i=unity" />
 
