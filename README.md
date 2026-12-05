@@ -55,7 +55,3 @@ Overleaf · Basic Linux
 **AI Technologies**
 
 LLMs · VLMs · RAG · LoRA · Fine-tuning · Multimodal Learning · Conversational Memory
-
-**Research Methods**
-
-User Studies · Experimental Design · Quantitative Analysis · Statistical Testing
